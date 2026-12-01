@@ -1,107 +1,107 @@
 {
  "season": 2026,
- "currentMatchupPeriod": 12,
- "latestScoringPeriod": 12,
+ "currentMatchupPeriod": 13,
+ "latestScoringPeriod": 13,
  "teams": [
   {
    "id": 1,
    "name": "Israeli Defense Forces",
    "owner": "Luis Lara",
    "wins": 8,
-   "losses": 3,
+   "losses": 4,
    "ties": 0,
-   "pointsFor": 1667.2999999999997,
-   "pointsAgainst": 1393.18
+   "pointsFor": 1781.8399999999997,
+   "pointsAgainst": 1549.78
   },
   {
    "id": 2,
    "name": "matt's Magnificent Team",
    "owner": "matt diaz",
    "wins": 5,
-   "losses": 6,
+   "losses": 7,
    "ties": 0,
-   "pointsFor": 1428.76,
-   "pointsAgainst": 1404.3
+   "pointsFor": 1560.6,
+   "pointsAgainst": 1548.7
   },
   {
    "id": 3,
    "name": "Fernando's Fantastic Team",
    "owner": "Fernando Verdoza",
    "wins": 6,
-   "losses": 5,
+   "losses": 6,
    "ties": 0,
-   "pointsFor": 1388.0,
-   "pointsAgainst": 1409.7800000000002
+   "pointsFor": 1483.4,
+   "pointsAgainst": 1568.2000000000003
   },
   {
    "id": 4,
    "name": "Andrew's Team",
    "owner": "Andrew Guzman",
    "wins": 6,
-   "losses": 5,
+   "losses": 6,
    "ties": 0,
-   "pointsFor": 1451.8,
-   "pointsAgainst": 1345.9
+   "pointsFor": 1567.1399999999999,
+   "pointsAgainst": 1527.64
   },
   {
    "id": 5,
-   "name": "Manjawn team n",
+   "name": "Manjawn team aggin",
    "owner": "Manny Fregoso",
    "wins": 4,
-   "losses": 7,
+   "losses": 8,
    "ties": 0,
-   "pointsFor": 1472.5,
-   "pointsAgainst": 1673.3999999999996
+   "pointsFor": 1623.24,
+   "pointsAgainst": 1845.1199999999997
   },
   {
    "id": 6,
    "name": "Gibbs Me That Ass ",
    "owner": "Erick Garcia",
-   "wins": 7,
+   "wins": 8,
    "losses": 4,
    "ties": 0,
-   "pointsFor": 1461.2800000000002,
-   "pointsAgainst": 1366.62
+   "pointsFor": 1643.0200000000002,
+   "pointsAgainst": 1481.9599999999998
   },
   {
    "id": 7,
    "name": "I miss de'von achane ",
    "owner": "Tyler Falwell",
-   "wins": 5,
+   "wins": 6,
    "losses": 6,
    "ties": 0,
-   "pointsFor": 1436.14,
-   "pointsAgainst": 1383.3
+   "pointsFor": 1592.74,
+   "pointsAgainst": 1497.84
   },
   {
    "id": 8,
    "name": "U SEE MY TDS ",
    "owner": "Melvin Esteva",
-   "wins": 8,
+   "wins": 9,
    "losses": 3,
    "ties": 0,
-   "pointsFor": 1478.7,
-   "pointsAgainst": 1498.22
+   "pointsFor": 1637.1200000000001,
+   "pointsAgainst": 1593.6200000000001
   },
   {
    "id": 9,
    "name": "LOVE THY NABERS",
    "owner": "christian guzman",
-   "wins": 3,
+   "wins": 4,
    "losses": 8,
    "ties": 0,
-   "pointsFor": 1337.32,
-   "pointsAgainst": 1470.44
+   "pointsFor": 1509.04,
+   "pointsAgainst": 1621.18
   },
   {
    "id": 10,
    "name": "John's Scary Team",
    "owner": "John Saens",
-   "wins": 3,
+   "wins": 4,
    "losses": 8,
    "ties": 0,
-   "pointsFor": 1250.0000000000002,
-   "pointsAgainst": 1426.66
+   "pointsFor": 1394.4000000000003,
+   "pointsAgainst": 1558.5
   }
  ]
 }
