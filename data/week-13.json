@@ -27,7 +27,7 @@
      {
       "name": "Tee Higgins",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -75,7 +75,7 @@
      {
       "name": "Eddy Pineiro",
       "pos": "K",
-      "slot": "BE",
+      "slot": "K",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -105,17 +105,9 @@
       "stats": {}
      },
      {
-      "name": "Malik Washington",
-      "pos": "WR",
-      "slot": "FLEX",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Spencer Shrader",
       "pos": "K",
-      "slot": "K",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -143,6 +135,14 @@
       "pts": 0,
       "injury": null,
       "stats": {}
+     },
+     {
+      "name": "Cooper Kupp",
+      "pos": "WR",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
      }
     ]
    },
@@ -153,7 +153,7 @@
      {
       "name": "A.J. Brown",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "IR",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -225,7 +225,7 @@
      {
       "name": "Jordan Mason",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -281,7 +281,15 @@
      {
       "name": "Brian Thomas Jr.",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Joe Milton III",
+      "pos": "QB",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -338,7 +346,7 @@
      {
       "name": "Quinshon Judkins",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -354,7 +362,7 @@
      {
       "name": "Josh Jacobs",
       "pos": "RB",
-      "slot": "IR",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -370,7 +378,7 @@
      {
       "name": "Trevor Lawrence",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -386,7 +394,7 @@
      {
       "name": "Jayden Daniels",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -395,14 +403,6 @@
       "name": "Will Reichard",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "J.J. McCarthy",
-      "pos": "QB",
-      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -426,14 +426,6 @@
      {
       "name": "Jaguars D/ST",
       "pos": "D/ST",
-      "slot": "D/ST",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Xavier Hutchinson",
-      "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -446,6 +438,14 @@
       "pts": 0,
       "injury": null,
       "stats": {}
+     },
+     {
+      "name": "Eagles D/ST",
+      "pos": "D/ST",
+      "slot": "D/ST",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
      }
     ]
    },
@@ -454,25 +454,9 @@
     "points": 0.0,
     "players": [
      {
-      "name": "Brock Bowers",
-      "pos": "TE",
-      "slot": "TE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Zay Flowers",
-      "pos": "WR",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Breece Hall",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -502,17 +486,9 @@
       "stats": {}
      },
      {
-      "name": "Braelon Allen",
-      "pos": "RB",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Nico Collins",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -526,24 +502,8 @@
       "stats": {}
      },
      {
-      "name": "Giants D/ST",
-      "pos": "D/ST",
-      "slot": "D/ST",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Fernando Mendoza",
       "pos": "QB",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Keon Coleman",
-      "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -576,7 +536,7 @@
      {
       "name": "Rashee Rice",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -584,7 +544,47 @@
      {
       "name": "Jacory Croskey-Merritt",
       "pos": "RB",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Travis Etienne Jr.",
+      "pos": "RB",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Zach Charbonnet",
+      "pos": "RB",
       "slot": "RB",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Travis Kelce",
+      "pos": "TE",
+      "slot": "TE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Bills D/ST",
+      "pos": "D/ST",
+      "slot": "D/ST",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Brenton Strange",
+      "pos": "TE",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -781,14 +781,6 @@
       "stats": {}
      },
      {
-      "name": "Travis Etienne Jr.",
-      "pos": "RB",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Cam Skattebo",
       "pos": "RB",
       "slot": "BE",
@@ -821,25 +813,9 @@
       "stats": {}
      },
      {
-      "name": "Travis Kelce",
-      "pos": "TE",
-      "slot": "TE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Isaiah Likely",
       "pos": "TE",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Zach Charbonnet",
-      "pos": "RB",
-      "slot": "FLEX",
+      "slot": "TE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -893,16 +869,24 @@
       "stats": {}
      },
      {
-      "name": "Bills D/ST",
-      "pos": "D/ST",
+      "name": "Josh Cameron",
+      "pos": "WR",
+      "slot": "FLEX",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Zay Flowers",
+      "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
      },
      {
-      "name": "Josh Cameron",
-      "pos": "WR",
+      "name": "Brock Bowers",
+      "pos": "TE",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -1333,14 +1317,6 @@
       "stats": {}
      },
      {
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Matthew Golden",
       "pos": "WR",
       "slot": "FLEX",
@@ -1359,6 +1335,22 @@
      {
       "name": "Derrick Henry",
       "pos": "RB",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Cam Ward",
+      "pos": "QB",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Jordan Addison",
+      "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -1494,6 +1486,14 @@
       "name": "Bengals D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Konata Mumpfield",
+      "pos": "WR",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
