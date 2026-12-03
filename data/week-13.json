@@ -27,7 +27,7 @@
      {
       "name": "Tee Higgins",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -35,7 +35,7 @@
      {
       "name": "Jaylen Waddle",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "WR",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -67,7 +67,7 @@
      {
       "name": "Brock Purdy",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -83,7 +83,7 @@
      {
       "name": "49ers D/ST",
       "pos": "D/ST",
-      "slot": "D/ST",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -99,7 +99,7 @@
      {
       "name": "Jalen Coker",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -115,7 +115,7 @@
      {
       "name": "Packers D/ST",
       "pos": "D/ST",
-      "slot": "BE",
+      "slot": "D/ST",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -131,7 +131,7 @@
      {
       "name": "Mac Jones",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -139,7 +139,7 @@
      {
       "name": "Cooper Kupp",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -891,6 +891,22 @@
       "pts": 0,
       "injury": null,
       "stats": {}
+     },
+     {
+      "name": "Kaelon Black",
+      "pos": "RB",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Browns D/ST",
+      "pos": "D/ST",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
      }
     ]
    }
@@ -992,7 +1008,7 @@
      {
       "name": "Ladd McConkey",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1000,7 +1016,7 @@
      {
       "name": "KC Concepcion",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1118,7 +1134,7 @@
      {
       "name": "Aaron Jones Sr.",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1158,7 +1174,7 @@
      {
       "name": "Tank Dell",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1166,7 +1182,7 @@
      {
       "name": "Mark Andrews",
       "pos": "TE",
-      "slot": "TE",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1182,7 +1198,7 @@
      {
       "name": "Malachi Fields",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1190,7 +1206,15 @@
      {
       "name": "Courtland Sutton",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "AJ Barner",
+      "pos": "TE",
+      "slot": "TE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1309,14 +1333,6 @@
       "stats": {}
      },
      {
-      "name": "Kenny Gainwell",
-      "pos": "RB",
-      "slot": "RB",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Matthew Golden",
       "pos": "WR",
       "slot": "FLEX",
@@ -1352,6 +1368,14 @@
       "name": "Jordan Addison",
       "pos": "WR",
       "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Dylan Sampson",
+      "pos": "RB",
+      "slot": "RB",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1421,7 +1445,7 @@
      {
       "name": "Antonio Williams",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "IR",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1429,7 +1453,7 @@
      {
       "name": "Kirk Cousins",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1494,6 +1518,14 @@
       "name": "Konata Mumpfield",
       "pos": "WR",
       "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "slot": "QB",
       "pts": 0,
       "injury": null,
       "stats": {}
