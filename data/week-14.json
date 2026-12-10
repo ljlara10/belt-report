@@ -249,7 +249,7 @@
      {
       "name": "Chiefs D/ST",
       "pos": "D/ST",
-      "slot": "D/ST",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -287,16 +287,24 @@
       "stats": {}
      },
      {
-      "name": "Bengals D/ST",
-      "pos": "D/ST",
+      "name": "Konata Mumpfield",
+      "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
      },
      {
-      "name": "Konata Mumpfield",
-      "pos": "WR",
+      "name": "Panthers D/ST",
+      "pos": "D/ST",
+      "slot": "D/ST",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Sione Vaki",
+      "pos": "RB",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -315,14 +323,6 @@
       "name": "Ashton Jeanty",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Tucker Kraft",
-      "pos": "TE",
-      "slot": "TE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -454,6 +454,14 @@
       "pts": 0,
       "injury": null,
       "stats": {}
+     },
+     {
+      "name": "Cade Otton",
+      "pos": "TE",
+      "slot": "TE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
      }
     ]
    },
@@ -504,7 +512,7 @@
      {
       "name": "Seahawks D/ST",
       "pos": "D/ST",
-      "slot": "BE",
+      "slot": "D/ST",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -520,7 +528,7 @@
      {
       "name": "Bryce Young",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -552,7 +560,7 @@
      {
       "name": "Buccaneers D/ST",
       "pos": "D/ST",
-      "slot": "D/ST",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -560,7 +568,7 @@
      {
       "name": "Cameron Dicker",
       "pos": "K",
-      "slot": "K",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -592,7 +600,7 @@
      {
       "name": "Cam Ward",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -606,9 +614,9 @@
       "stats": {}
      },
      {
-      "name": "Devin Singletary",
-      "pos": "RB",
-      "slot": "BE",
+      "name": "Ka'imi Fairbairn",
+      "pos": "K",
+      "slot": "K",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -823,7 +831,7 @@
      {
       "name": "Rome Odunze",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "WR",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -831,7 +839,7 @@
      {
       "name": "Brandon Aubrey",
       "pos": "K",
-      "slot": "K",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -893,22 +901,6 @@
       "stats": {}
      },
      {
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Malachi Fields",
-      "pos": "WR",
-      "slot": "WR",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Courtland Sutton",
       "pos": "WR",
       "slot": "BE",
@@ -920,6 +912,22 @@
       "name": "AJ Barner",
       "pos": "TE",
       "slot": "TE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Drew Stevens",
+      "pos": "K",
+      "slot": "K",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Devaughn Vele",
+      "pos": "WR",
+      "slot": "FLEX",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -968,7 +976,7 @@
      {
       "name": "Matthew Stafford",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -976,7 +984,7 @@
      {
       "name": "Deebo Samuel Sr.",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -984,14 +992,6 @@
      {
       "name": "Omar Cooper Jr.",
       "pos": "WR",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Alvin Kamara",
-      "pos": "RB",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -1032,7 +1032,7 @@
      {
       "name": "George Pickens",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
@@ -1062,7 +1062,7 @@
       "stats": {}
      },
      {
-      "name": "Brian Thomas Jr.",
+      "name": "Pat Bryant",
       "pos": "WR",
       "slot": "BE",
       "pts": 0,
@@ -1070,8 +1070,16 @@
       "stats": {}
      },
      {
-      "name": "Joe Milton III",
+      "name": "Shedeur Sanders",
       "pos": "QB",
+      "slot": "QB",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Joe Mixon",
+      "pos": "RB",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -1261,14 +1269,6 @@
       "stats": {}
      },
      {
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "slot": "BE",
-      "pts": 0,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Dalton Kincaid",
       "pos": "TE",
       "slot": "TE",
@@ -1349,16 +1349,24 @@
       "stats": {}
      },
      {
-      "name": "Cooper Kupp",
-      "pos": "WR",
+      "name": "Dylan Sampson",
+      "pos": "RB",
       "slot": "BE",
       "pts": 0,
       "injury": null,
       "stats": {}
      },
      {
-      "name": "Kurtis Rourke",
-      "pos": "QB",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "slot": "BE",
+      "pts": 0,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Xavier Hutchinson",
+      "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "injury": null,
@@ -1507,7 +1515,7 @@
       "stats": {}
      },
      {
-      "name": "Emanuel Wilson",
+      "name": "J.K. Dobbins",
       "pos": "RB",
       "slot": "BE",
       "pts": 0,
