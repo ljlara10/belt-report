@@ -71,23 +71,28 @@ def main():
                 for e in roster:
                     p = e.get("playerPoolEntry", {})
                     pl = p.get("player", {})
-                    raw = {}
+                    raw, proj = {}, None
                     for st in pl.get("stats") or []:
-                        if (st.get("scoringPeriodId") == week and st.get("statSourceId") == 0
-                                and st.get("statSplitTypeId") == 1):
+                        if st.get("scoringPeriodId") != week or st.get("statSplitTypeId") != 1:
+                            continue
+                        if st.get("statSourceId") == 0 and not raw:
                             raw = st.get("stats") or {}
-                            break
+                        elif st.get("statSourceId") == 1 and proj is None:
+                            proj = round(st.get("appliedTotal") or 0, 2)  # ESPN projection
                     line = {k: raw[i] for k, i in STATS.items() if raw.get(i)}
                     players.append({
                         "name": pl.get("fullName"),
                         "pos": POS.get(pl.get("defaultPositionId"), str(pl.get("defaultPositionId"))),
                         "slot": SLOT.get(e.get("lineupSlotId"), str(e.get("lineupSlotId"))),
                         "pts": round(p.get("appliedStatTotal") or 0, 2),
+                        "proj": proj,
                         "injury": pl.get("injuryStatus"),
                         "stats": line,
                     })
+                starters = [x["proj"] or 0 for x in players if x["slot"] not in ("BE", "IR")]
                 game[side] = {"teamId": s.get("teamId"),
                               "points": s.get("totalPoints"),
+                              "projected": round(sum(starters), 2),
                               "players": players}
             games.append(game)
         if games:
