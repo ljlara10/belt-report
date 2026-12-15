@@ -7,12 +7,14 @@
    "home": {
     "teamId": 9,
     "points": 179.8,
+    "projected": 133.97,
     "players": [
      {
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
       "slot": "WR",
       "pts": 26.2,
+      "proj": 18.98,
       "injury": null,
       "stats": {
        "rec": 8.0,
@@ -25,6 +27,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 32.7,
+      "proj": 17.95,
       "injury": null,
       "stats": {
        "rushYds": 102.0,
@@ -38,6 +41,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 5.8,
+      "proj": 14.69,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -49,6 +53,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 8.3,
+      "proj": 14.83,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -60,6 +65,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 28.9,
+      "proj": 12.67,
       "injury": null,
       "stats": {
        "rushYds": 60.0,
@@ -74,6 +80,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 9.8,
+      "proj": 11.96,
       "injury": null,
       "stats": {
        "rushYds": 66.0,
@@ -86,6 +93,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 9.5,
+      "proj": 8.97,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -97,6 +105,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 8.8,
+      "proj": 10.38,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -108,6 +117,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 15.5,
+      "proj": 9.7,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -120,6 +130,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 8.9,
+      "proj": 10.07,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -131,6 +142,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 19.0,
+      "proj": 7.22,
       "injury": null,
       "stats": {}
      },
@@ -139,6 +151,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 4.4,
+      "proj": 9.36,
       "injury": null,
       "stats": {
        "rushYds": 12.0,
@@ -151,6 +164,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 3.1,
+      "proj": 9.37,
       "injury": null,
       "stats": {
        "rec": 1.0,
@@ -162,6 +176,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 13.0,
+      "proj": 8.18,
       "injury": null,
       "stats": {}
      },
@@ -170,6 +185,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 16.9,
+      "proj": 10.65,
       "injury": null,
       "stats": {
        "rec": 6.0,
@@ -182,6 +198,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 26.6,
+      "proj": 18.52,
       "injury": null,
       "stats": {
        "passYds": 230.0,
@@ -194,6 +211,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 0.9,
+      "proj": 6.21,
       "injury": null,
       "stats": {
        "rushYds": 9.0
@@ -204,12 +222,14 @@
    "away": {
     "teamId": 3,
     "points": 125.36,
+    "projected": 132.4,
     "players": [
      {
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "slot": "RB",
       "pts": 33.6,
+      "proj": 22.43,
       "injury": null,
       "stats": {
        "rushYds": 156.0,
@@ -224,6 +244,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 5.6,
+      "proj": 14.18,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -235,6 +256,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 21.2,
+      "proj": 15.59,
       "injury": null,
       "stats": {
        "rushYds": 7.0,
@@ -248,6 +270,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 24.96,
+      "proj": 19.13,
       "injury": null,
       "stats": {
        "passYds": 324.0,
@@ -262,6 +285,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 20.3,
+      "proj": 13.5,
       "injury": null,
       "stats": {
        "rushYds": 45.0,
@@ -276,6 +300,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 3.1,
+      "proj": 11.7,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -287,6 +312,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 0,
+      "proj": 9.83,
       "injury": null,
       "stats": {}
      },
@@ -295,6 +321,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 4.1,
+      "proj": 12.5,
       "injury": null,
       "stats": {
        "rushYds": 15.0,
@@ -307,6 +334,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 10.6,
+      "proj": 10.46,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -318,6 +346,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 8.1,
+      "proj": 8.47,
       "injury": null,
       "stats": {
        "rushYds": 18.0,
@@ -330,6 +359,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": -4.0,
+      "proj": 5.25,
       "injury": null,
       "stats": {}
      },
@@ -338,6 +368,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 9.0,
+      "proj": 9.77,
       "injury": null,
       "stats": {}
      },
@@ -346,6 +377,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": 4.1,
+      "proj": 17.5,
       "injury": null,
       "stats": {
        "passYds": 155.0,
@@ -358,6 +390,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 18.0,
+      "proj": 8.92,
       "injury": null,
       "stats": {
        "rushYds": 12.0,
@@ -371,6 +404,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 4.1,
+      "proj": 7.43,
       "injury": null,
       "stats": {
        "rushYds": 41.0
@@ -381,6 +415,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 7.5,
+      "proj": 8.35,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -392,6 +427,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 8.0,
+      "proj": 4.5,
       "injury": null,
       "stats": {
        "rushYds": 65.0,
@@ -407,12 +443,14 @@
    "home": {
     "teamId": 7,
     "points": 160.62,
+    "projected": 137.16,
     "players": [
      {
       "name": "De'Von Achane",
       "pos": "RB",
       "slot": "RB",
       "pts": 10.6,
+      "proj": 18.2,
       "injury": null,
       "stats": {
        "rushYds": 36.0,
@@ -425,6 +463,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 31.2,
+      "proj": 17.08,
       "injury": null,
       "stats": {
        "rec": 8.0,
@@ -437,6 +476,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 24.2,
+      "proj": 15.29,
       "injury": null,
       "stats": {
        "rushYds": 41.0,
@@ -451,6 +491,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 28.2,
+      "proj": 14.78,
       "injury": null,
       "stats": {
        "rec": 10.0,
@@ -462,6 +503,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 11.3,
+      "proj": 14.04,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -473,6 +515,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 14.5,
+      "proj": 13.97,
       "injury": null,
       "stats": {
        "rushYds": 51.0,
@@ -485,6 +528,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 9.82,
+      "proj": 16.25,
       "injury": null,
       "stats": {
        "passYds": 178.0,
@@ -498,6 +542,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 32.7,
+      "proj": 10.92,
       "injury": null,
       "stats": {
        "rec": 6.0,
@@ -510,6 +555,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 9.8,
+      "proj": 10.95,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -521,6 +567,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 2.8,
+      "proj": 12.03,
       "injury": null,
       "stats": {
        "rushYds": 15.0,
@@ -533,6 +580,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 0,
+      "proj": 9.91,
       "injury": null,
       "stats": {}
      },
@@ -541,6 +589,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 14.0,
+      "proj": 7.22,
       "injury": null,
       "stats": {}
      },
@@ -549,6 +598,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 7.0,
+      "proj": 9.38,
       "injury": null,
       "stats": {}
      },
@@ -557,6 +607,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 9.0,
+      "proj": 9.47,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -568,6 +619,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 5.6,
+      "proj": 8.24,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -579,6 +631,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": -0.38,
+      "proj": 16.4,
       "injury": null,
       "stats": {
        "passYds": 18.0,
@@ -591,6 +644,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 9.0,
+      "proj": 7.52,
       "injury": null,
       "stats": {
        "rushYds": 61.0,
@@ -603,12 +657,14 @@
    "away": {
     "teamId": 2,
     "points": 114.5,
+    "projected": 134.49,
     "players": [
      {
       "name": "Puka Nacua",
       "pos": "WR",
       "slot": "WR",
       "pts": 12.4,
+      "proj": 21.05,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -620,6 +676,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 9.0,
+      "proj": 17.67,
       "injury": null,
       "stats": {
        "rushYds": 83.0,
@@ -632,6 +689,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 24.5,
+      "proj": 14.34,
       "injury": null,
       "stats": {
        "rec": 9.0,
@@ -644,6 +702,7 @@
       "pos": "TE",
       "slot": "FLEX",
       "pts": 0,
+      "proj": 12.03,
       "injury": null,
       "stats": {}
      },
@@ -652,6 +711,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 13.9,
+      "proj": 14.78,
       "injury": null,
       "stats": {
        "rec": 6.0,
@@ -663,6 +723,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 21.0,
+      "proj": 11.57,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -675,6 +736,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 10.3,
+      "proj": 12.62,
       "injury": null,
       "stats": {
        "rushYds": 46.0,
@@ -688,6 +750,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 8.8,
+      "proj": 12.31,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -699,6 +762,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 14.4,
+      "proj": 16.75,
       "injury": null,
       "stats": {
        "passYds": 175.0,
@@ -712,6 +776,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 12.2,
+      "proj": 10.41,
       "injury": null,
       "stats": {
        "rushYds": 2.0,
@@ -725,6 +790,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 5.4,
+      "proj": 9.37,
       "injury": null,
       "stats": {
        "rushYds": 54.0
@@ -735,6 +801,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 4.7,
+      "proj": 8.85,
       "injury": null,
       "stats": {
        "rushYds": 22.0,
@@ -747,6 +814,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 4.8,
+      "proj": 9.52,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -758,6 +826,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 0,
+      "proj": 8.19,
       "injury": null,
       "stats": {}
      },
@@ -766,6 +835,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 5.0,
+      "proj": 8.27,
       "injury": null,
       "stats": {
        "rushYds": 42.0,
@@ -778,6 +848,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 2.0,
+      "proj": 4.95,
       "injury": null,
       "stats": {}
      },
@@ -786,6 +857,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 7.0,
+      "proj": 8.73,
       "injury": null,
       "stats": {}
      }
@@ -797,12 +869,14 @@
    "home": {
     "teamId": 6,
     "points": 98.64,
+    "projected": 123.64,
     "players": [
      {
       "name": "Jonathan Taylor",
       "pos": "RB",
       "slot": "RB",
       "pts": 25.1,
+      "proj": 17.75,
       "injury": null,
       "stats": {
        "rushYds": 98.0,
@@ -817,6 +891,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 5.5,
+      "proj": 13.82,
       "injury": null,
       "stats": {
        "rushYds": 6.0,
@@ -829,6 +904,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 12.9,
+      "proj": 12.71,
       "injury": null,
       "stats": {
        "rec": 6.0,
@@ -840,6 +916,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 9.9,
+      "proj": 14.36,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -852,6 +929,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 19.2,
+      "proj": 13.74,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -864,6 +942,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 0,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -872,6 +951,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 4.4,
+      "proj": 11.53,
       "injury": null,
       "stats": {
        "rushYds": 35.0,
@@ -884,6 +964,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 3.2,
+      "proj": 8.37,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -895,6 +976,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 1.0,
+      "proj": 6.17,
       "injury": null,
       "stats": {}
      },
@@ -903,6 +985,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": 21.66,
+      "proj": 15.48,
       "injury": null,
       "stats": {
        "passYds": 184.0,
@@ -917,6 +1000,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 3.7,
+      "proj": 12.75,
       "injury": null,
       "stats": {
        "rushYds": 37.0
@@ -927,6 +1011,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 5.7,
+      "proj": 9.11,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -938,6 +1023,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 7.8,
+      "proj": 9.08,
       "injury": null,
       "stats": {
        "rushYds": 15.0,
@@ -951,6 +1037,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 12.6,
+      "proj": 8.28,
       "injury": null,
       "stats": {
        "rushYds": 63.0,
@@ -964,6 +1051,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 1.0,
+      "proj": 9.41,
       "injury": null,
       "stats": {}
      },
@@ -972,6 +1060,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 16.44,
+      "proj": 15.78,
       "injury": null,
       "stats": {
        "passYds": 206.0,
@@ -984,6 +1073,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 14.4,
+      "proj": 8.83,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -996,12 +1086,14 @@
    "away": {
     "teamId": 8,
     "points": 123.92,
+    "projected": 137.45,
     "players": [
      {
       "name": "Amon-Ra St. Brown",
       "pos": "WR",
       "slot": "WR",
       "pts": 28.7,
+      "proj": 18.82,
       "injury": null,
       "stats": {
        "rec": 10.0,
@@ -1014,6 +1106,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 15.4,
+      "proj": 17.26,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -1026,6 +1119,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 13.0,
+      "proj": 13.86,
       "injury": null,
       "stats": {
        "rushYds": 41.0,
@@ -1039,6 +1133,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 15.5,
+      "proj": 13.67,
       "injury": null,
       "stats": {
        "rushYds": 41.0,
@@ -1052,6 +1147,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 8.5,
+      "proj": 12.12,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -1063,6 +1159,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 7.0,
+      "proj": 13.15,
       "injury": null,
       "stats": {
        "rushYds": 33.0,
@@ -1075,6 +1172,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 24.72,
+      "proj": 21.05,
       "injury": null,
       "stats": {
        "passYds": 203.0,
@@ -1087,6 +1185,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 4.1,
+      "proj": 11.12,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -1098,6 +1197,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 0,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -1106,6 +1206,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 20.4,
+      "proj": 10.25,
       "injury": null,
       "stats": {
        "rushYds": 100.0,
@@ -1119,6 +1220,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 2.0,
+      "proj": 10.26,
       "injury": null,
       "stats": {}
      },
@@ -1127,6 +1229,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 5.0,
+      "proj": 6.14,
       "injury": null,
       "stats": {}
      },
@@ -1135,6 +1238,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 2.1,
+      "proj": 0,
       "injury": null,
       "stats": {
        "rushYds": 3.0,
@@ -1147,6 +1251,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": 26.1,
+      "proj": 16.91,
       "injury": null,
       "stats": {
        "passYds": 245.0,
@@ -1159,6 +1264,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 23.7,
+      "proj": 12.22,
       "injury": null,
       "stats": {
        "rushYds": 49.0,
@@ -1173,6 +1279,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": 17.66,
+      "proj": 16.84,
       "injury": null,
       "stats": {
        "passYds": 164.0,
@@ -1185,6 +1292,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 19.9,
+      "proj": 9.31,
       "injury": null,
       "stats": {
        "rec": 7.0,
@@ -1200,12 +1308,14 @@
    "home": {
     "teamId": 4,
     "points": 106.96,
+    "projected": 133.15,
     "players": [
      {
       "name": "Christian McCaffrey",
       "pos": "RB",
       "slot": "RB",
       "pts": 13.8,
+      "proj": 18.52,
       "injury": null,
       "stats": {
        "rushYds": 68.0,
@@ -1218,6 +1328,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 9.9,
+      "proj": 15.88,
       "injury": null,
       "stats": {
        "rushYds": 57.0,
@@ -1230,6 +1341,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 35.66,
+      "proj": 19.32,
       "injury": null,
       "stats": {
        "passYds": 334.0,
@@ -1243,6 +1355,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 10.5,
+      "proj": 14.78,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -1255,6 +1368,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 5.6,
+      "proj": 13.82,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -1266,6 +1380,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 10.3,
+      "proj": 12.22,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -1278,6 +1393,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 7.2,
+      "proj": 12.4,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -1289,6 +1405,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 2.0,
+      "proj": 9.93,
       "injury": null,
       "stats": {}
      },
@@ -1297,6 +1414,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 10.0,
+      "proj": 10.42,
       "injury": null,
       "stats": {
        "rushYds": 40.0,
@@ -1308,6 +1426,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 7.0,
+      "proj": 10.13,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -1319,6 +1438,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 2.5,
+      "proj": 8.45,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -1330,6 +1450,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 2.0,
+      "proj": 5.86,
       "injury": null,
       "stats": {}
      },
@@ -1338,6 +1459,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 2.6,
+      "proj": 9.81,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -1349,6 +1471,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 0,
+      "proj": 4.14,
       "injury": null,
       "stats": {}
      },
@@ -1357,6 +1480,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": 37.26,
+      "proj": 16.39,
       "injury": null,
       "stats": {
        "passYds": 269.0,
@@ -1370,6 +1494,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 0,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -1378,6 +1503,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 0,
+      "proj": 0,
       "injury": null,
       "stats": {}
      }
@@ -1386,12 +1512,14 @@
    "away": {
     "teamId": 10,
     "points": 120.3,
+    "projected": 124.95,
     "players": [
      {
       "name": "Bijan Robinson",
       "pos": "RB",
       "slot": "RB",
       "pts": 31.3,
+      "proj": 18.9,
       "injury": null,
       "stats": {
        "rushYds": 83.0,
@@ -1405,6 +1533,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 8.3,
+      "proj": 17.58,
       "injury": null,
       "stats": {
        "rushYds": 43.0,
@@ -1417,6 +1546,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 8.9,
+      "proj": 12.96,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -1428,6 +1558,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 1.2,
+      "proj": 12.24,
       "injury": null,
       "stats": {
        "rec": 1.0,
@@ -1439,6 +1570,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 23.7,
+      "proj": 10.93,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -1451,6 +1583,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 0,
+      "proj": 9.59,
       "injury": null,
       "stats": {}
      },
@@ -1459,6 +1592,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 7.8,
+      "proj": 14.1,
       "injury": null,
       "stats": {
        "rushYds": 52.0,
@@ -1471,6 +1605,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 10.1,
+      "proj": 9.7,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -1482,6 +1617,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 3.6,
+      "proj": 9.53,
       "injury": null,
       "stats": {
        "rushYds": 36.0
@@ -1492,6 +1628,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 18.0,
+      "proj": 8.65,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -1503,6 +1640,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 21.1,
+      "proj": 15.48,
       "injury": null,
       "stats": {
        "passYds": 205.0,
@@ -1516,6 +1654,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 10.0,
+      "proj": 8.7,
       "injury": null,
       "stats": {}
      },
@@ -1524,6 +1663,7 @@
       "pos": "D/ST",
       "slot": "BE",
       "pts": 9.0,
+      "proj": 2.46,
       "injury": null,
       "stats": {}
      },
@@ -1532,6 +1672,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": 5.44,
+      "proj": 16.13,
       "injury": null,
       "stats": {
        "passYds": 131.0,
@@ -1546,6 +1687,7 @@
       "pos": "K",
       "slot": "BE",
       "pts": 14.0,
+      "proj": 8.49,
       "injury": null,
       "stats": {}
      },
@@ -1554,6 +1696,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 8.0,
+      "proj": 4.47,
       "injury": null,
       "stats": {}
      },
@@ -1562,6 +1705,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 33.8,
+      "proj": 9.2,
       "injury": null,
       "stats": {
        "rec": 8.0,
@@ -1577,12 +1721,14 @@
    "home": {
     "teamId": 1,
     "points": 138.66,
+    "projected": 136.68,
     "players": [
      {
       "name": "Ja'Marr Chase",
       "pos": "WR",
       "slot": "WR",
       "pts": 3.2,
+      "proj": 19.95,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -1594,6 +1740,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 18.8,
+      "proj": 16.03,
       "injury": null,
       "stats": {
        "rushYds": 56.0,
@@ -1607,6 +1754,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 34.1,
+      "proj": 14.7,
       "injury": null,
       "stats": {
        "rushYds": 173.0,
@@ -1621,6 +1769,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 14.8,
+      "proj": 15.08,
       "injury": null,
       "stats": {
        "rushYds": 46.0,
@@ -1633,6 +1782,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 14.1,
+      "proj": 13.71,
       "injury": null,
       "stats": {
        "rushYds": 81.0,
@@ -1644,6 +1794,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 3.4,
+      "proj": 12.23,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -1655,6 +1806,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 7.8,
+      "proj": 12.0,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -1666,6 +1818,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 14.16,
+      "proj": 18.15,
       "injury": null,
       "stats": {
        "passYds": 254.0,
@@ -1679,6 +1832,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 19.3,
+      "proj": 11.34,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -1691,6 +1845,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 3.7,
+      "proj": 10.35,
       "injury": null,
       "stats": {
        "rec": 2.0,
@@ -1702,6 +1857,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 10.1,
+      "proj": 9.81,
       "injury": null,
       "stats": {
        "rec": 3.0,
@@ -1713,6 +1869,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 8.3,
+      "proj": 10.26,
       "injury": null,
       "stats": {
        "rushYds": 3.0,
@@ -1725,6 +1882,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 27.8,
+      "proj": 9.48,
       "injury": null,
       "stats": {
        "rec": 8.0,
@@ -1737,6 +1895,7 @@
       "pos": "RB",
       "slot": "IR",
       "pts": 0,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -1745,6 +1904,7 @@
       "pos": "D/ST",
       "slot": "BE",
       "pts": 7.0,
+      "proj": 4.66,
       "injury": null,
       "stats": {}
      },
@@ -1753,6 +1913,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 1.4,
+      "proj": 8.97,
       "injury": null,
       "stats": {
        "rec": 1.0,
@@ -1764,6 +1925,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 12.0,
+      "proj": 8.81,
       "injury": null,
       "stats": {}
      },
@@ -1772,6 +1934,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 14.0,
+      "proj": 8.21,
       "injury": null,
       "stats": {}
      }
@@ -1780,12 +1943,14 @@
    "away": {
     "teamId": 5,
     "points": 165.76,
+    "projected": 126.83,
     "players": [
      {
       "name": "Brock Bowers",
       "pos": "TE",
       "slot": "BE",
       "pts": 0,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -1794,6 +1959,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 35.3,
+      "proj": 16.36,
       "injury": null,
       "stats": {
        "rushYds": 144.0,
@@ -1807,6 +1973,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 26.0,
+      "proj": 14.21,
       "injury": null,
       "stats": {
        "rec": 5.0,
@@ -1819,6 +1986,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 19.8,
+      "proj": 16.5,
       "injury": null,
       "stats": {
        "rushYds": 102.0,
@@ -1832,6 +2000,7 @@
       "pos": "RB",
       "slot": "FLEX",
       "pts": 32.4,
+      "proj": 12.31,
       "injury": null,
       "stats": {
        "rushYds": 124.0,
@@ -1845,6 +2014,7 @@
       "pos": "QB",
       "slot": "QB",
       "pts": 13.26,
+      "proj": 18.99,
       "injury": null,
       "stats": {
        "passYds": 209.0,
@@ -1858,6 +2028,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 4.3,
+      "proj": 11.47,
       "injury": null,
       "stats": {
        "rec": 1.0,
@@ -1869,6 +2040,7 @@
       "pos": "WR",
       "slot": "FLEX",
       "pts": 9.5,
+      "proj": 12.0,
       "injury": null,
       "stats": {
        "rushYds": 2.0,
@@ -1882,6 +2054,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 8.0,
+      "proj": 12.19,
       "injury": null,
       "stats": {
        "rec": 4.0,
@@ -1893,6 +2066,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 7.2,
+      "proj": 10.71,
       "injury": null,
       "stats": {
        "rushYds": 14.0,
@@ -1905,6 +2079,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 15.5,
+      "proj": 11.0,
       "injury": null,
       "stats": {
        "rec": 6.0,
@@ -1916,6 +2091,7 @@
       "pos": "RB",
       "slot": "BE",
       "pts": 11.9,
+      "proj": 9.6,
       "injury": null,
       "stats": {
        "rushYds": 59.0,
@@ -1927,6 +2103,7 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 8.0,
+      "proj": 6.65,
       "injury": null,
       "stats": {}
      },
@@ -1935,6 +2112,7 @@
       "pos": "K",
       "slot": "K",
       "pts": 8.0,
+      "proj": 9.02,
       "injury": null,
       "stats": {}
      },
@@ -1943,6 +2121,7 @@
       "pos": "QB",
       "slot": "BE",
       "pts": 11.64,
+      "proj": 16.28,
       "injury": null,
       "stats": {
        "passYds": 216.0,
@@ -1956,6 +2135,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 9.2,
+      "proj": 9.32,
       "injury": null,
       "stats": {
        "rec": 6.0,
@@ -1967,6 +2147,7 @@
       "pos": "TE",
       "slot": "BE",
       "pts": 13.6,
+      "proj": 9.2,
       "injury": null,
       "stats": {
        "rec": 4.0,
