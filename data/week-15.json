@@ -170,7 +170,7 @@
    "home": {
     "teamId": 6,
     "points": 0.0,
-    "projected": 140.37,
+    "projected": 140.85,
     "players": [
      {
       "name": "Rams D/ST",
@@ -213,7 +213,7 @@
       "pos": "WR",
       "slot": "WR",
       "pts": 0,
-      "proj": 21.04,
+      "proj": 21.07,
       "injury": null,
       "stats": {}
      },
@@ -265,7 +265,7 @@
      {
       "name": "Stefon Diggs",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "pts": 0,
       "proj": 11.12,
       "injury": null,
@@ -301,18 +301,36 @@
      {
       "name": "Konata Mumpfield",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "pts": 0,
       "proj": 10.67,
       "injury": null,
       "stats": {}
      },
      {
-      "name": "Sione Vaki",
+      "name": "Ted Hurst III",
+      "pos": "WR",
+      "slot": "BE",
+      "pts": 0,
+      "proj": 9.19,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Bengals D/ST",
+      "pos": "D/ST",
+      "slot": "BE",
+      "pts": 0,
+      "proj": 4.85,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Josh Williams",
       "pos": "RB",
       "slot": "BE",
       "pts": 0,
-      "proj": 2.47,
+      "proj": 6.58,
       "injury": null,
       "stats": {}
      }
@@ -321,7 +339,7 @@
    "away": {
     "teamId": 4,
     "points": 0.0,
-    "projected": 133.03,
+    "projected": 133.04,
     "players": [
      {
       "name": "Christian McCaffrey",
@@ -463,7 +481,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 0,
-      "proj": 8.23,
+      "proj": 8.24,
       "injury": null,
       "stats": {}
      },
@@ -509,7 +527,7 @@
       "pos": "WR",
       "slot": "BE",
       "pts": 0,
-      "proj": 11.85,
+      "proj": 11.86,
       "injury": null,
       "stats": {}
      },
@@ -671,7 +689,7 @@
    "away": {
     "teamId": 3,
     "points": 0.0,
-    "projected": 127.6,
+    "projected": 125.47,
     "players": [
      {
       "name": "A.J. Brown",
@@ -685,9 +703,9 @@
      {
       "name": "Bucky Irving",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "pts": 0,
-      "proj": 21.71,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -721,7 +739,7 @@
      {
       "name": "Deebo Samuel Sr.",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "pts": 0,
       "proj": 14.33,
       "injury": null,
@@ -748,7 +766,7 @@
      {
       "name": "Jordan Mason",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "pts": 0,
       "proj": 9.0,
       "injury": null,
@@ -827,11 +845,11 @@
       "stats": {}
      },
      {
-      "name": "Joe Mixon",
+      "name": "Sean Tucker",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "pts": 0,
-      "proj": null,
+      "proj": 14.25,
       "injury": null,
       "stats": {}
      }
@@ -999,15 +1017,6 @@
       "stats": {}
      },
      {
-      "name": "Raiders D/ST",
-      "pos": "D/ST",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 3.4,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Caleb Douglas",
       "pos": "WR",
       "slot": "BE",
@@ -1024,7 +1033,7 @@
    "home": {
     "teamId": 2,
     "points": 0.0,
-    "projected": 130.5,
+    "projected": 133.21,
     "players": [
      {
       "name": "Saquon Barkley",
@@ -1180,11 +1189,11 @@
       "stats": {}
      },
      {
-      "name": "Eagles D/ST",
+      "name": "Jets D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
       "pts": 0,
-      "proj": 4.9,
+      "proj": 7.61,
       "injury": null,
       "stats": {}
      }
@@ -1193,7 +1202,7 @@
    "away": {
     "teamId": 5,
     "points": 0.0,
-    "projected": 131.67,
+    "projected": 131.68,
     "players": [
      {
       "name": "Breece Hall",
@@ -1317,7 +1326,7 @@
       "pos": "RB",
       "slot": "RB",
       "pts": 0,
-      "proj": 19.76,
+      "proj": 19.77,
       "injury": null,
       "stats": {}
      },
@@ -1494,20 +1503,20 @@
       "stats": {}
      },
      {
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 5.94,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Xavier Hutchinson",
       "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "proj": 8.16,
+      "injury": null,
+      "stats": {}
+     },
+     {
+      "name": "Tyler Higbee",
+      "pos": "TE",
+      "slot": "BE",
+      "pts": 0,
+      "proj": 8.34,
       "injury": null,
       "stats": {}
      }
@@ -1516,7 +1525,7 @@
    "away": {
     "teamId": 9,
     "points": 0.0,
-    "projected": 134.21,
+    "projected": 134.23,
     "players": [
      {
       "name": "Ashton Jeanty",
@@ -1667,7 +1676,7 @@
       "pos": "TE",
       "slot": "TE",
       "pts": 0,
-      "proj": 9.2,
+      "proj": 9.22,
       "injury": null,
       "stats": {}
      },
