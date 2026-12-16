@@ -671,7 +671,7 @@
    "away": {
     "teamId": 3,
     "points": 0.0,
-    "projected": 122.41,
+    "projected": 127.6,
     "players": [
      {
       "name": "A.J. Brown",
@@ -730,7 +730,7 @@
      {
       "name": "Omar Cooper Jr.",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "pts": 0,
       "proj": 8.8,
       "injury": null,
@@ -775,7 +775,7 @@
      {
       "name": "George Pickens",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "pts": 0,
       "proj": 13.99,
       "injury": null,
