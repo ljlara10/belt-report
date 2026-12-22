@@ -6,87 +6,119 @@
    "winner": "UNDECIDED",
    "home": {
     "teamId": 1,
-    "points": 0.0,
-    "projected": 159.91,
+    "points": 145.78,
+    "projected": 158.1,
     "players": [
      {
       "name": "Ja'Marr Chase",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 21.54,
+      "pts": 27.1,
+      "proj": 21.53,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 9.0,
+       "recYds": 121.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Chase Brown",
       "pos": "RB",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 11.1,
       "proj": 15.39,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 88.0,
+       "rec": 2.0,
+       "recYds": 3.0
+      }
      },
      {
       "name": "Kenneth Walker III",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 24.8,
       "proj": 22.58,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 113.0,
+       "rushTD": 2.0,
+       "rec": 1.0,
+       "recYds": 5.0
+      }
      },
      {
       "name": "Cam Skattebo",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 9.92,
+      "pts": 19.2,
+      "proj": 9.89,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 117.0,
+       "rushTD": 1.0,
+       "rec": 1.0,
+       "recYds": 5.0
+      }
      },
      {
       "name": "Carnell Tate",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 16.83,
+      "pts": 5.1,
+      "proj": 16.84,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 3.0,
+       "recYds": 21.0
+      }
      },
      {
       "name": "Joe Burrow",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
+      "pts": 16.18,
       "proj": 21.88,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 257.0,
+       "passTD": 2.0,
+       "int": 1.0,
+       "rushYds": -1.0
+      }
      },
      {
       "name": "Parker Washington",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
-      "proj": 14.74,
+      "pts": 8.3,
+      "proj": 13.56,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 33.0
+      }
      },
      {
       "name": "Isaiah Likely",
       "pos": "TE",
       "slot": "BE",
-      "pts": 0,
-      "proj": 12.52,
+      "pts": 4.0,
+      "proj": 12.46,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 20.0
+      }
      },
      {
       "name": "Cam Little",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
-      "proj": 10.2,
+      "pts": 12.0,
+      "proj": 9.75,
       "injury": null,
       "stats": {}
      },
@@ -94,26 +126,31 @@
       "name": "Emmett Johnson",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 1.9,
       "proj": 6.1,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 19.0
+      }
      },
      {
       "name": "Denzel Boston",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 11.03,
+      "pts": 2.6,
+      "proj": 10.71,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 16.0
+      }
      },
      {
       "name": "Vikings D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 5.08,
+      "pts": 3.0,
+      "proj": 4.93,
       "injury": null,
       "stats": {}
      },
@@ -121,35 +158,46 @@
       "name": "Jonah Coleman",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 18.2,
       "proj": 18.25,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 48.0,
+       "rushTD": 1.0,
+       "rec": 4.0,
+       "recYds": 34.0
+      }
      },
      {
       "name": "Zay Flowers",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 13.95,
+      "pts": 10.4,
+      "proj": 13.98,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 44.0
+      }
      },
      {
       "name": "Brock Bowers",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
-      "proj": 13.42,
+      "pts": 20.0,
+      "proj": 13.39,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 9.0,
+       "recYds": 110.0
+      }
      },
      {
       "name": "Browns D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "pts": 0,
-      "proj": 7.5,
+      "pts": 5.0,
+      "proj": 7.35,
       "injury": null,
       "stats": {}
      },
@@ -157,27 +205,31 @@
       "name": "Tyler Allgeier",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 9.68,
+      "pts": 6.4,
+      "proj": 11.58,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 48.0,
+       "rec": 1.0,
+       "recYds": 6.0
+      }
      }
     ]
    }
   },
   {
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 6,
-    "points": 0.0,
-    "projected": 140.85,
+    "points": 115.96,
+    "projected": 135.09,
     "players": [
      {
       "name": "Rams D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "pts": 0,
-      "proj": 5.41,
+      "pts": 7.0,
+      "proj": 5.38,
       "injury": null,
       "stats": {}
      },
@@ -185,70 +237,96 @@
       "name": "Patrick Mahomes",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
+      "pts": 6.46,
       "proj": 18.19,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 109.0,
+       "rushYds": 21.0
+      }
      },
      {
       "name": "Josh Downs",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 1.6,
       "proj": 9.74,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 6.0
+      }
      },
      {
       "name": "Javonte Williams",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 9.8,
       "proj": 15.51,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 65.0,
+       "rec": 2.0,
+       "recYds": 13.0
+      }
      },
      {
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
+      "pts": 17.5,
       "proj": 21.07,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 65.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Keenan Allen",
       "pos": "WR",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 7.54,
+      "slot": "WR",
+      "pts": 3.3,
+      "proj": 7.53,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 13.0
+      }
      },
      {
       "name": "Antonio Williams",
       "pos": "WR",
       "slot": "IR",
-      "pts": 0,
-      "proj": 0,
+      "pts": 14.6,
+      "proj": 9.38,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 4.0,
+       "recYds": 46.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Kirk Cousins",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 18.78,
       "proj": 14.36,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 262.0,
+       "passTD": 3.0,
+       "int": 2.0,
+       "rushYds": 3.0
+      }
      },
      {
       "name": "Tyler Bass",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
+      "pts": 9.0,
       "proj": 9.46,
       "injury": null,
       "stats": {}
@@ -257,7 +335,7 @@
       "name": "Chiefs D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
+      "pts": 6.0,
       "proj": 8.34,
       "injury": null,
       "stats": {}
@@ -265,18 +343,21 @@
      {
       "name": "Stefon Diggs",
       "pos": "WR",
-      "slot": "WR",
-      "pts": 0,
-      "proj": 11.12,
+      "slot": "BE",
+      "pts": 12.4,
+      "proj": 11.18,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 74.0
+      }
      },
      {
       "name": "Ollie Gordon II",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "pts": 0,
-      "proj": 13.58,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -284,43 +365,61 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 22.18,
+      "pts": 30.2,
+      "proj": 22.92,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 133.0,
+       "rushTD": 2.0,
+       "rec": 3.0,
+       "recYds": 19.0
+      }
      },
      {
       "name": "T.J. Hockenson",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
+      "pts": 15.2,
       "proj": 11.66,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 32.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Konata Mumpfield",
       "pos": "WR",
-      "slot": "BE",
-      "pts": 0,
+      "slot": "FLEX",
+      "pts": 16.9,
       "proj": 10.67,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 4.0,
+       "rec": 6.0,
+       "recYds": 45.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Ted Hurst III",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
+      "pts": 3.9,
       "proj": 9.19,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 3.0,
+       "recYds": 29.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Bengals D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "pts": 0,
+      "pts": -8.0,
       "proj": 4.85,
       "injury": null,
       "stats": {}
@@ -329,53 +428,73 @@
       "name": "Josh Williams",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 6.58,
+      "pts": 8.2,
+      "proj": 9.5,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 7.0,
+       "rec": 4.0,
+       "recYds": 35.0
+      }
      }
     ]
    },
    "away": {
     "teamId": 4,
-    "points": 0.0,
-    "projected": 133.04,
+    "points": 157.94,
+    "projected": 133.65,
     "players": [
      {
       "name": "Christian McCaffrey",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 28.2,
       "proj": 21.43,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 39.0,
+       "rec": 7.0,
+       "recYds": 113.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "James Cook III",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 17.84,
+      "pts": 11.5,
+      "proj": 17.85,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 115.0
+      }
      },
      {
       "name": "Josh Allen",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
-      "proj": 21.48,
+      "pts": 32.54,
+      "proj": 21.49,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 296.0,
+       "passTD": 4.0,
+       "int": 1.0,
+       "rushYds": 47.0
+      }
      },
      {
       "name": "Tetairoa McMillan",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 14.65,
+      "pts": 34.1,
+      "proj": 14.74,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 171.0,
+       "recTD": 2.0
+      }
      },
      {
       "name": "Davante Adams",
@@ -389,26 +508,33 @@
      {
       "name": "Tyler Warren",
       "pos": "TE",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 10.23,
+      "slot": "TE",
+      "pts": 12.5,
+      "proj": 10.19,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 8.0,
+       "recYds": 65.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Rome Odunze",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 12.79,
+      "pts": 15.2,
+      "proj": 12.81,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 102.0
+      }
      },
      {
       "name": "Brandon Aubrey",
       "pos": "K",
-      "slot": "BE",
-      "pts": 0,
+      "slot": "K",
+      "pts": 6.0,
       "proj": 9.03,
       "injury": null,
       "stats": {}
@@ -417,26 +543,33 @@
       "name": "Aaron Jones Sr.",
       "pos": "RB",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 9.3,
       "proj": 10.36,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 32.0,
+       "rec": 4.0,
+       "recYds": 21.0
+      }
      },
      {
       "name": "Makai Lemon",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 7.14,
+      "pts": 10.4,
+      "proj": 7.66,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 4.0,
+       "recYds": 64.0
+      }
      },
      {
       "name": "Broncos D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 7.64,
+      "pts": 5.0,
+      "proj": 7.58,
       "injury": null,
       "stats": {}
      },
@@ -444,17 +577,24 @@
       "name": "Caleb Williams",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 16.78,
+      "pts": 32.54,
+      "proj": 16.8,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 391.0,
+       "passTD": 1.0,
+       "rushYds": 48.0,
+       "rushTD": 1.0,
+       "rec": 1.0,
+       "recYds": 11.0
+      }
      },
      {
       "name": "Isiah Pacheco",
       "pos": "RB",
       "slot": "BE",
       "pts": 0,
-      "proj": 1.82,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -462,42 +602,43 @@
       "name": "Tank Dell",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 6.3,
+      "pts": 11.8,
+      "proj": 7.34,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 68.0
+      }
      },
      {
       "name": "Courtland Sutton",
       "pos": "WR",
-      "slot": "BE",
-      "pts": 0,
+      "slot": "FLEX",
+      "pts": 3.6,
       "proj": 8.17,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 26.0
+      }
      },
      {
       "name": "AJ Barner",
       "pos": "TE",
-      "slot": "TE",
-      "pts": 0,
+      "slot": "BE",
+      "pts": 8.0,
       "proj": 8.24,
       "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Drew Stevens",
-      "pos": "K",
-      "slot": "K",
-      "pts": 0,
-      "proj": 10.83,
-      "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 2.0,
+       "rec": 3.0,
+       "recYds": 48.0
+      }
      },
      {
       "name": "Devaughn Vele",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "pts": 0,
       "proj": 7.78,
       "injury": null,
@@ -507,29 +648,36 @@
    }
   },
   {
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 7,
-    "points": 0.0,
-    "projected": 144.99,
+    "points": 113.66,
+    "projected": 144.73,
     "players": [
      {
       "name": "Chris Olave",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
+      "pts": 19.4,
       "proj": 14.66,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 3.0,
+       "recYds": 104.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Emeka Egbuka",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
+      "pts": 4.1,
       "proj": 11.86,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 21.0
+      }
      },
      {
       "name": "Drake Maye",
@@ -544,26 +692,33 @@
       "name": "Christian Watson",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 17.6,
       "proj": 16.62,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 56.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Sam LaPorta",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
+      "pts": 6.3,
       "proj": 9.55,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 13.0
+      }
      },
      {
       "name": "Seahawks D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 9.3,
+      "pts": 6.0,
+      "proj": 9.19,
       "injury": null,
       "stats": {}
      },
@@ -571,35 +726,47 @@
       "name": "Hunter Henry",
       "pos": "TE",
       "slot": "BE",
-      "pts": 0,
+      "pts": 15.0,
       "proj": 6.95,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 40.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Bryce Young",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 30.5,
       "proj": 16.99,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 340.0,
+       "passTD": 4.0,
+       "rushYds": 9.0
+      }
      },
      {
       "name": "Tony Pollard",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 17.8,
       "proj": 19.95,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 143.0,
+       "rec": 2.0,
+       "recYds": 15.0
+      }
      },
      {
       "name": "Drake London",
       "pos": "WR",
       "slot": "WR",
       "pts": 0,
-      "proj": 15.15,
+      "proj": 14.98,
       "injury": null,
       "stats": {}
      },
@@ -616,17 +783,8 @@
       "name": "Buccaneers D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "pts": 0,
-      "proj": 7.89,
-      "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Cameron Dicker",
-      "pos": "K",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 8.55,
+      "pts": 5.0,
+      "proj": 7.77,
       "injury": null,
       "stats": {}
      },
@@ -634,62 +792,97 @@
       "name": "Matthew Golden",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 8.4,
       "proj": 18.02,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 6.0,
+       "rec": 4.0,
+       "recYds": 38.0
+      }
      },
      {
       "name": "DK Metcalf",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 11.43,
+      "pts": 12.7,
+      "proj": 11.47,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 67.0
+      }
      },
      {
       "name": "Derrick Henry",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 13.37,
+      "pts": 13.4,
+      "proj": 13.39,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 40.0,
+       "rushTD": 1.0,
+       "rec": 3.0,
+       "recYds": 4.0
+      }
      },
      {
       "name": "Cam Ward",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
+      "pts": 18.76,
       "proj": 18.09,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 249.0,
+       "passTD": 2.0,
+       "rushYds": 8.0
+      }
      },
      {
       "name": "Jordan Addison",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 9.14,
+      "pts": 23.6,
+      "proj": 9.13,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 15.0,
+       "rec": 7.0,
+       "recYds": 91.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Ka'imi Fairbairn",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
+      "pts": 6.0,
       "proj": 10.28,
       "injury": null,
       "stats": {}
+     },
+     {
+      "name": "Braelon Allen",
+      "pos": "RB",
+      "slot": "BE",
+      "pts": 20.6,
+      "proj": 11.01,
+      "injury": null,
+      "stats": {
+       "rushYds": 86.0,
+       "rushTD": 1.0,
+       "rec": 3.0,
+       "recYds": 10.0
+      }
      }
     ]
    },
    "away": {
     "teamId": 3,
-    "points": 0.0,
-    "projected": 125.47,
+    "points": 135.62,
+    "projected": 127.84,
     "players": [
      {
       "name": "A.J. Brown",
@@ -713,17 +906,21 @@
       "name": "Kyle Pitts Sr.",
       "pos": "TE",
       "slot": "BE",
-      "pts": 0,
-      "proj": 7.85,
+      "pts": 17.7,
+      "proj": 7.76,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 57.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Texans D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 4.79,
+      "pts": 6.0,
+      "proj": 6.14,
       "injury": null,
       "stats": {}
      },
@@ -731,35 +928,46 @@
       "name": "Matthew Stafford",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 15.0,
       "proj": 15.63,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 180.0,
+       "passTD": 2.0,
+       "rushYds": -2.0
+      }
      },
      {
       "name": "Deebo Samuel Sr.",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
-      "proj": 14.33,
+      "pts": 9.5,
+      "proj": 14.32,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 4.0,
+       "rec": 4.0,
+       "recYds": 51.0
+      }
      },
      {
       "name": "Omar Cooper Jr.",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
+      "pts": 2.4,
       "proj": 8.8,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 14.0
+      }
      },
      {
       "name": "Chase McLaughlin",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
-      "proj": 8.41,
+      "pts": 10.0,
+      "proj": 8.42,
       "injury": null,
       "stats": {}
      },
@@ -767,50 +975,70 @@
       "name": "Jordan Mason",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 3.8,
       "proj": 9.0,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 26.0,
+       "rec": 1.0,
+       "recYds": 2.0
+      }
      },
      {
       "name": "Luther Burden III",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 12.34,
+      "pts": 21.2,
+      "proj": 12.36,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 92.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "George Kittle",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
+      "pts": 13.8,
       "proj": 14.09,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 4.0,
+       "recYds": 38.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "George Pickens",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 13.99,
+      "pts": 14.0,
+      "proj": 14.09,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 90.0
+      }
      },
      {
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 15.15,
+      "pts": 13.9,
+      "proj": 14.71,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 70.0,
+       "rushTD": 1.0,
+       "rec": 1.0,
+       "recYds": -1.0
+      }
      },
      {
-      "name": "Chris Rodriguez Jr.",
-      "pos": "RB",
+      "name": "Brandon Aiyuk",
+      "pos": "WR",
       "slot": "BE",
       "pts": 0,
       "proj": 0,
@@ -818,40 +1046,55 @@
       "stats": {}
      },
      {
-      "name": "Brandon Aiyuk",
-      "pos": "WR",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 6.41,
-      "injury": null,
-      "stats": {}
-     },
-     {
       "name": "Pat Bryant",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 21.4,
       "proj": 11.7,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 7.0,
+       "recYds": 84.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Shedeur Sanders",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
-      "proj": 16.42,
+      "pts": 4.52,
+      "proj": 16.48,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 208.0,
+       "int": 2.0,
+       "rushYds": 22.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Sean Tucker",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 14.25,
+      "pts": 21.3,
+      "proj": 15.53,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 93.0,
+       "rushTD": 2.0
+      }
+     },
+     {
+      "name": "Kaelon Black",
+      "pos": "RB",
+      "slot": "BE",
+      "pts": 9.1,
+      "proj": 5.99,
+      "injury": null,
+      "stats": {
+       "rushYds": 31.0,
+       "rushTD": 1.0
+      }
      }
     ]
    }
@@ -860,33 +1103,39 @@
    "winner": "UNDECIDED",
    "home": {
     "teamId": 8,
-    "points": 0.0,
-    "projected": 147.49,
+    "points": 133.4,
+    "projected": 147.9,
     "players": [
      {
       "name": "Amon-Ra St. Brown",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 17.56,
+      "pts": 6.4,
+      "proj": 17.55,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 3.0,
+       "recYds": 34.0
+      }
      },
      {
       "name": "CeeDee Lamb",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 20.36,
+      "pts": 4.1,
+      "proj": 20.52,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 21.0
+      }
      },
      {
       "name": "Jeremiyah Love",
       "pos": "RB",
       "slot": "IR",
       "pts": 0,
-      "proj": 11.01,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -894,26 +1143,34 @@
       "name": "Kyren Williams",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 13.9,
       "proj": 14.34,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 34.0,
+       "rec": 3.0,
+       "recYds": 15.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Jameson Williams",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 12.25,
+      "pts": 13.8,
+      "proj": 12.23,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 78.0
+      }
      },
      {
       "name": "Quinshon Judkins",
       "pos": "RB",
       "slot": "IR",
       "pts": 0,
-      "proj": 14.1,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -921,35 +1178,48 @@
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
-      "proj": 11.66,
+      "pts": 18.4,
+      "proj": 11.87,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 7.0,
+       "recYds": 114.0
+      }
      },
      {
       "name": "Josh Jacobs",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 17.5,
       "proj": 17.71,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 82.0,
+       "rushTD": 1.0,
+       "rec": 1.0,
+       "recYds": 23.0
+      }
      },
      {
       "name": "Kyle Monangai",
       "pos": "RB",
       "slot": "FLEX",
-      "pts": 0,
-      "proj": 9.6,
+      "pts": 12.9,
+      "proj": 9.61,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 42.0,
+       "rushTD": 1.0,
+       "rec": 1.0,
+       "recYds": 17.0
+      }
      },
      {
       "name": "Trevor Lawrence",
       "pos": "QB",
       "slot": "BE",
       "pts": 0,
-      "proj": 16.43,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -957,25 +1227,35 @@
       "name": "Chuba Hubbard",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 21.95,
+      "pts": 26.0,
+      "proj": 21.97,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 100.0,
+       "rushTD": 2.0,
+       "rec": 3.0,
+       "recYds": 10.0
+      }
      },
      {
       "name": "Jayden Daniels",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 13.78,
       "proj": 18.89,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 192.0,
+       "passTD": 2.0,
+       "int": 2.0,
+       "rushYds": 21.0
+      }
      },
      {
       "name": "Will Reichard",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
+      "pts": 7.0,
       "proj": 10.25,
       "injury": null,
       "stats": {}
@@ -984,17 +1264,20 @@
       "name": "Chig Okonkwo",
       "pos": "TE",
       "slot": "BE",
-      "pts": 0,
+      "pts": 1.9,
       "proj": 9.23,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 9.0
+      }
      },
      {
       "name": "Jaguars D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 6.41,
+      "pts": 13.0,
+      "proj": 6.44,
       "injury": null,
       "stats": {}
      },
@@ -1002,56 +1285,74 @@
       "name": "RJ Harvey",
       "pos": "RB",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 11.7,
       "proj": 12.07,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 18.0,
+       "rec": 6.0,
+       "recYds": 39.0
+      }
      },
      {
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
-      "proj": 19.92,
+      "pts": 16.4,
+      "proj": 19.91,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 145.0,
+       "rushYds": 46.0,
+       "rushTD": 1.0
+      }
      },
      {
       "name": "Caleb Douglas",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 10.89,
+      "pts": 3.6,
+      "proj": 10.79,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 26.0
+      }
      }
     ]
    }
   },
   {
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 2,
-    "points": 0.0,
-    "projected": 133.21,
+    "points": 140.04,
+    "projected": 132.17,
     "players": [
      {
       "name": "Saquon Barkley",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 8.3,
+      "pts": 7.6,
+      "proj": 8.35,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 37.0,
+       "rec": 2.0,
+       "recYds": 19.0
+      }
      },
      {
       "name": "Trey McBride",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
-      "proj": 15.24,
+      "pts": 13.1,
+      "proj": 15.21,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 71.0
+      }
      },
      {
       "name": "Colston Loveland",
@@ -1066,53 +1367,73 @@
       "name": "Garrett Wilson",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 17.7,
       "proj": 13.26,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 4.0,
+       "recYds": 77.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "DJ Moore",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 12.98,
+      "pts": 29.3,
+      "proj": 13.0,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 113.0,
+       "recTD": 2.0
+      }
      },
      {
       "name": "Jaylen Warren",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 15.55,
+      "pts": 4.9,
+      "proj": 15.56,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 19.0,
+       "rec": 2.0,
+       "recYds": 10.0
+      }
      },
      {
       "name": "Michael Pittman Jr.",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 3.88,
+      "pts": 0.9,
+      "proj": 3.89,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": -1.0
+      }
      },
      {
       "name": "Dak Prescott",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
-      "proj": 16.6,
+      "pts": 28.04,
+      "proj": 16.56,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 181.0,
+       "rushYds": 48.0,
+       "rushTD": 3.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Jakobi Meyers",
       "pos": "WR",
       "slot": "WR",
       "pts": 0,
-      "proj": 10.26,
+      "proj": 9.28,
       "injury": null,
       "stats": {}
      },
@@ -1120,43 +1441,61 @@
       "name": "Blake Corum",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 23.4,
       "proj": 19.46,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 149.0,
+       "rushTD": 1.0,
+       "rec": 2.0,
+       "recYds": 5.0
+      }
      },
      {
       "name": "Xavier Worthy",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
+      "pts": 2.2,
       "proj": 5.33,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 2.0,
+       "rec": 1.0,
+       "recYds": 10.0
+      }
      },
      {
       "name": "Woody Marks",
       "pos": "RB",
       "slot": "FLEX",
-      "pts": 0,
-      "proj": 9.05,
+      "pts": 4.6,
+      "proj": 9.11,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 7.0,
+       "rec": 3.0,
+       "recYds": 9.0
+      }
      },
      {
       "name": "Rico Dowdle",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 7.79,
+      "pts": 6.8,
+      "proj": 7.8,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 38.0,
+       "rec": 3.0,
+       "recYds": 20.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Jason Sanders",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
+      "pts": 9.0,
       "proj": 13.2,
       "injury": null,
       "stats": {}
@@ -1165,7 +1504,7 @@
       "name": "Jake Bates",
       "pos": "K",
       "slot": "BE",
-      "pts": 0,
+      "pts": 11.0,
       "proj": 8.59,
       "injury": null,
       "stats": {}
@@ -1183,17 +1522,22 @@
       "name": "Joe Milton III",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 10.84,
+      "pts": 22.8,
+      "proj": 10.86,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 235.0,
+       "passTD": 1.0,
+       "rushYds": 34.0,
+       "rushTD": 1.0
+      }
      },
      {
       "name": "Jets D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 7.61,
+      "pts": 10.0,
+      "proj": 7.53,
       "injury": null,
       "stats": {}
      }
@@ -1201,42 +1545,55 @@
    },
    "away": {
     "teamId": 5,
-    "points": 0.0,
-    "projected": 131.68,
+    "points": 90.4,
+    "projected": 130.06,
     "players": [
      {
       "name": "Breece Hall",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 5.9,
       "proj": 13.81,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 40.0,
+       "rec": 1.0,
+       "recYds": 9.0
+      }
      },
      {
       "name": "D'Andre Swift",
       "pos": "RB",
-      "slot": "FLEX",
-      "pts": 0,
-      "proj": 14.21,
+      "slot": "BE",
+      "pts": 16.5,
+      "proj": 14.22,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 25.0,
+       "rushTD": 1.0,
+       "rec": 4.0,
+       "recYds": 40.0
+      }
      },
      {
       "name": "Marvin Harrison Jr.",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 9.0,
+      "pts": 15.8,
+      "proj": 9.43,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 4.0,
+       "recYds": 58.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Chris Boswell",
       "pos": "K",
-      "slot": "K",
+      "slot": "BE",
       "pts": 0,
-      "proj": 9.94,
+      "proj": 0,
       "injury": null,
       "stats": {}
      },
@@ -1244,52 +1601,75 @@
       "name": "Nico Collins",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 12.25,
+      "pts": 8.7,
+      "proj": 12.69,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 37.0
+      }
      },
      {
       "name": "C.J. Stroud",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
-      "proj": 15.32,
+      "pts": 8.9,
+      "proj": 15.24,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 235.0,
+       "passTD": 1.0,
+       "int": 2.0,
+       "rushYds": 15.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Fernando Mendoza",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 27.96,
       "proj": 14.4,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 224.0,
+       "passTD": 2.0,
+       "int": 1.0,
+       "rushYds": 70.0,
+       "rushTD": 1.0
+      }
      },
      {
       "name": "Justin Jefferson",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 20.3,
+      "pts": 19.4,
+      "proj": 20.29,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 8.0,
+       "recYds": 54.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Rhamondre Stevenson",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 13.47,
+      "pts": 16.4,
+      "proj": 13.57,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 81.0,
+       "rec": 4.0,
+       "recYds": 43.0
+      }
      },
      {
       "name": "Jason Myers",
       "pos": "K",
-      "slot": "BE",
-      "pts": 0,
+      "slot": "K",
+      "pts": 15.0,
       "proj": 8.75,
       "injury": null,
       "stats": {}
@@ -1298,53 +1678,71 @@
       "name": "Rashee Rice",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 2.7,
       "proj": 9.55,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 7.0
+      }
      },
      {
       "name": "Jacory Croskey-Merritt",
       "pos": "RB",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 13.61,
+      "slot": "FLEX",
+      "pts": 1.4,
+      "proj": 13.62,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 34.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Travis Etienne Jr.",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 14.4,
       "proj": 12.66,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 46.0,
+       "rushTD": 1.0,
+       "rec": 3.0,
+       "recYds": 8.0
+      }
      },
      {
       "name": "Zach Charbonnet",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 7.7,
       "proj": 19.77,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 60.0,
+       "rec": 1.0,
+       "recYds": 7.0
+      }
      },
      {
       "name": "Travis Kelce",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
+      "pts": 11.2,
       "proj": 11.58,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 62.0
+      }
      },
      {
       "name": "Bills D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 5.29,
+      "pts": -1.0,
+      "proj": 5.0,
       "injury": null,
       "stats": {}
      },
@@ -1352,80 +1750,110 @@
       "name": "Brenton Strange",
       "pos": "TE",
       "slot": "BE",
-      "pts": 0,
-      "proj": 6.72,
+      "pts": 4.0,
+      "proj": 6.27,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 20.0
+      }
      }
     ]
    }
   },
   {
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 10,
-    "points": 0.0,
-    "projected": 130.08,
+    "points": 119.48,
+    "projected": 128.98,
     "players": [
      {
       "name": "Bijan Robinson",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 19.42,
+      "pts": 11.5,
+      "proj": 18.87,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 68.0,
+       "rec": 3.0,
+       "recYds": 37.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Omarion Hampton",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 11.0,
+      "pts": 8.6,
+      "proj": 11.62,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 44.0,
+       "rec": 4.0,
+       "recYds": 22.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Tee Higgins",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
+      "pts": 21.6,
       "proj": 15.02,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 96.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Jaylen Waddle",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
+      "pts": 10.4,
       "proj": 9.24,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 3.0,
+       "recYds": 14.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Dalton Kincaid",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
-      "proj": 7.77,
+      "pts": 1.6,
+      "proj": 7.78,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 6.0
+      }
      },
      {
       "name": "Brock Purdy",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
-      "proj": 22.98,
+      "pts": 22.58,
+      "proj": 22.99,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 327.0,
+       "passTD": 3.0,
+       "int": 1.0,
+       "rushYds": 15.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "Eddy Pineiro",
       "pos": "K",
       "slot": "BE",
-      "pts": 0,
+      "pts": 5.0,
       "proj": 8.16,
       "injury": null,
       "stats": {}
@@ -1434,8 +1862,8 @@
       "name": "49ers D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
-      "proj": 8.89,
+      "pts": 8.0,
+      "proj": 8.85,
       "injury": null,
       "stats": {}
      },
@@ -1443,25 +1871,32 @@
       "name": "Bo Nix",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
+      "pts": 21.04,
       "proj": 18.91,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 326.0,
+       "passTD": 3.0,
+       "int": 2.0
+      }
      },
      {
       "name": "Jalen Coker",
       "pos": "WR",
-      "slot": "FLEX",
-      "pts": 0,
-      "proj": 12.72,
+      "slot": "BE",
+      "pts": 4.8,
+      "proj": 12.8,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 3.0,
+       "recYds": 18.0
+      }
      },
      {
       "name": "Spencer Shrader",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
+      "pts": 2.0,
       "proj": 11.54,
       "injury": null,
       "stats": {}
@@ -1470,8 +1905,8 @@
       "name": "Packers D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "pts": 0,
-      "proj": 6.94,
+      "pts": 10.0,
+      "proj": 7.11,
       "injury": null,
       "stats": {}
      },
@@ -1479,68 +1914,90 @@
       "name": "Khalil Shakir",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 11.5,
+      "pts": 25.0,
+      "proj": 11.52,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 10.0,
+       "rec": 5.0,
+       "recYds": 130.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Mac Jones",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
+      "pts": -0.2,
       "proj": 0,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": -2.0
+      }
      },
      {
       "name": "Dylan Sampson",
       "pos": "RB",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 8.81,
+      "slot": "FLEX",
+      "pts": 8.2,
+      "proj": 11.55,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 48.0,
+       "rec": 2.0,
+       "recYds": 14.0
+      }
      },
      {
       "name": "Xavier Hutchinson",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 8.16,
+      "pts": 6.4,
+      "proj": 8.59,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 4.0,
+       "recYds": 24.0
+      }
      },
      {
       "name": "Tyler Higbee",
       "pos": "TE",
       "slot": "BE",
-      "pts": 0,
+      "pts": 1.4,
       "proj": 8.34,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 1.0,
+       "recYds": 4.0
+      }
      }
     ]
    },
    "away": {
     "teamId": 9,
-    "points": 0.0,
-    "projected": 134.23,
+    "points": 132.4,
+    "projected": 134.79,
     "players": [
      {
       "name": "Ashton Jeanty",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
+      "pts": 22.5,
       "proj": 15.12,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 39.0,
+       "rec": 4.0,
+       "recYds": 86.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Steelers D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 0,
+      "pts": 10.0,
       "proj": 7.42,
       "injury": null,
       "stats": {}
@@ -1549,10 +2006,13 @@
       "name": "Mike Evans",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
+      "pts": 15.6,
       "proj": 14.39,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 5.0,
+       "recYds": 106.0
+      }
      },
      {
       "name": "Jaxson Dart",
@@ -1567,88 +2027,118 @@
       "name": "Adonai Mitchell",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
+      "pts": 6.9,
       "proj": 10.06,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 49.0
+      }
      },
      {
       "name": "Jared Goff",
       "pos": "QB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 15.02,
+      "pts": 6.58,
+      "proj": 15.0,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 167.0,
+       "rushYds": -1.0
+      }
      },
      {
       "name": "DeVonta Smith",
       "pos": "WR",
       "slot": "BE",
-      "pts": 0,
-      "proj": 14.05,
+      "pts": 19.9,
+      "proj": 14.73,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 4.0,
+       "recYds": 99.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Malik Nabers",
       "pos": "WR",
       "slot": "WR",
-      "pts": 0,
-      "proj": 13.72,
+      "pts": 21.4,
+      "proj": 13.67,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 6.0,
+       "recYds": 94.0,
+       "recTD": 1.0
+      }
      },
      {
       "name": "Jordan Love",
       "pos": "QB",
       "slot": "QB",
-      "pts": 0,
-      "proj": 20.3,
+      "pts": 27.3,
+      "proj": 20.28,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "passYds": 215.0,
+       "passTD": 2.0,
+       "rushYds": 47.0,
+       "rushTD": 1.0
+      }
      },
      {
       "name": "Bears D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "pts": 0,
-      "proj": 4.14,
+      "pts": 1.0,
+      "proj": 4.02,
       "injury": null,
       "stats": {}
      },
      {
       "name": "Ladd McConkey",
       "pos": "WR",
-      "slot": "FLEX",
-      "pts": 0,
-      "proj": 12.99,
+      "slot": "BE",
+      "pts": 4.3,
+      "proj": 12.79,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 3.0,
+       "recYds": 33.0,
+       "fumLost": 1.0
+      }
      },
      {
       "name": "KC Concepcion",
       "pos": "WR",
       "slot": "FLEX",
-      "pts": 0,
-      "proj": 12.06,
+      "pts": 5.6,
+      "proj": 12.72,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 36.0
+      }
      },
      {
       "name": "Jonathan Taylor",
       "pos": "RB",
       "slot": "RB",
-      "pts": 0,
-      "proj": 19.57,
+      "pts": 9.6,
+      "proj": 20.14,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 16.0,
+       "rec": 5.0,
+       "recYds": 30.0
+      }
      },
      {
       "name": "Cairo Santos",
       "pos": "K",
       "slot": "K",
-      "pts": 0,
+      "pts": 3.0,
       "proj": 9.44,
       "injury": null,
       "stats": {}
@@ -1657,37 +2147,51 @@
       "name": "Justice Hill",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 8.14,
+      "pts": 13.0,
+      "proj": 8.15,
       "injury": null,
-      "stats": {}
-     },
-     {
-      "name": "Samaje Perine",
-      "pos": "RB",
-      "slot": "BE",
-      "pts": 0,
-      "proj": 8.73,
-      "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 31.0,
+       "rec": 6.0,
+       "recYds": 39.0
+      }
      },
      {
       "name": "Cade Otton",
       "pos": "TE",
       "slot": "TE",
-      "pts": 0,
+      "pts": 5.2,
       "proj": 9.22,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rec": 2.0,
+       "recYds": 32.0
+      }
      },
      {
       "name": "Jaylen Wright",
       "pos": "RB",
       "slot": "BE",
-      "pts": 0,
-      "proj": 4.19,
+      "pts": 3.6,
+      "proj": 8.11,
       "injury": null,
-      "stats": {}
+      "stats": {
+       "rushYds": 36.0
+      }
+     },
+     {
+      "name": "Raheim Sanders",
+      "pos": "RB",
+      "slot": "FLEX",
+      "pts": 12.2,
+      "proj": 12.39,
+      "injury": null,
+      "stats": {
+       "rushYds": 28.0,
+       "rushTD": 1.0,
+       "rec": 2.0,
+       "recYds": 14.0
+      }
      }
     ]
    }
